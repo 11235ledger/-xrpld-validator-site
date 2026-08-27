@@ -4,8 +4,98 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>vortexdorje.com</title>
+<meta name="description" content="XRP Ledger validator operator — vortexdorje.com">
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #0a0d0a;
+    --fg: #c9f2c9;
+    --dim: #6b8f6b;
+    --accent: #4be36a;
+    --rule: #1f3a24;
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--fg);
+  }
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem 1.25rem;
+    font-family: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  main {
+    width: 100%;
+    max-width: 40rem;
+  }
+  .prompt { color: var(--accent); }
+  h1 {
+    margin: 0 0 0.25rem;
+    font-size: 1.15rem;
+    font-weight: 600;
+    color: var(--fg);
+    letter-spacing: 0.02em;
+  }
+  .tagline {
+    margin: 0 0 1.5rem;
+    color: var(--dim);
+  }
+  dl {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 0.55rem 1rem;
+    margin: 0;
+    padding: 1.1rem 0 0;
+    border-top: 1px solid var(--rule);
+  }
+  dt {
+    color: var(--dim);
+    white-space: nowrap;
+  }
+  dd {
+    margin: 0;
+    word-break: break-all;
+  }
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+  a:hover, a:focus-visible {
+    text-decoration: underline;
+  }
+  @media (max-width: 30em) {
+    dl { grid-template-columns: 1fr; gap: 0.15rem 0; }
+    dt { margin-top: 0.6rem; }
+  }
+</style>
 </head>
 <body>
-<p>XRP Ledger validator operator.</p>
+<main>
+  <h1><span class="prompt">$</span> whoami</h1>
+  <p class="tagline">11235 — XRP Ledger validator operator</p>
+  <dl>
+    <dt>domain</dt>
+    <dd>vortexdorje.com</dd>
+
+    <dt>validator</dt>
+    <dd>nHU1fUjDVKg7hJxEX8MGkFpGr354TKAVaf57mj38UrveHLv6sU25</dd>
+
+    <dt>network</dt>
+    <dd>main</dd>
+
+    <dt>domain proof</dt>
+    <dd><a href="/.well-known/xrp-ledger.toml">/.well-known/xrp-ledger.toml</a></dd>
+
+    <dt>contact</dt>
+    <dd><a href="mailto:QubitLedgerSi@proton.me">QubitLedgerSi@proton.me</a></dd>
+  </dl>
+</main>
 </body>
 </html>
